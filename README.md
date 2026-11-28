@@ -16,3 +16,45 @@ AI Engineer & Data Scientist | Machine Learning | Deep Learning | Computer Visio
 ![](https://github-profile-trophy.vercel.app/?username=AhmedNemo11&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+# 🚀 Featured Projects
+
+### 🤖 AI & Machine Learning
+
+<a href="https://github.com/AhmedNemo11/Machine-learning-kaggle-projects-">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AhmedNemo11&repo=Machine-learning-kaggle-projects-&theme=tokyonight" />
+</a>
+
+<a href="https://github.com/AhmedNemo11/face-detection-recognition">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AhmedNemo11&repo=face-detection-recognition&theme=tokyonight" />
+</a>
+
+<a href="https://github.com/AhmedNemo11/Android-App-Skin-Cancer-Detector">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AhmedNemo11&repo=Android-App-Skin-Cancer-Detector&theme=tokyonight" />
+</a>
+
+### 💻 Other Projects
+
+- [Python Projects](https://github.com/AhmedNemo11?tab=repositories&q=&language=python)
+- [Explore All My Repositories](https://github.com/AhmedNemo11?tab=repositories)
+
+---
+
+# 📊 Most Used Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedNemo11&layout=compact&theme=tokyonight&hide_border=true" />
+
+---
+
+# 🤝 Let's Connect
+
+- GitHub: [AhmedNemo11](https://github.com/AhmedNemo11)
+- Email: ghonema904@gmail.com
+- LinkedIn & Socials: [My Links](https://linktr.ee/ahmed_ghonem)
+
+---
+
+<p align="center">
+  <b>Building Intelligent Solutions with AI & Data Science 🚀</b>
+</p>
